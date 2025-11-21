@@ -1,0 +1,163 @@
+/* Global reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #e8ecf3, #f9fbff);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  color: #333;
+}
+
+/* Testimonial Section */
+.testimonial-section {
+  text-align: center;
+  max-width: 900px;
+  width: 100%;
+  margin: auto;
+}
+
+.title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #2a2a2a;
+  letter-spacing: 1px;
+}
+
+.testimonial-container {
+  display: flex;
+  justify-content: center;
+}
+
+/* Card */
+.card {
+  background: #ffffff;
+  width: 500px;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 35px rgba(0,0,0,0.15);
+}
+
+/* Profile Image */
+.img-wrapper {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin-bottom: 20px;
+  border: 4px solid #6c63ff;
+}
+
+.profile-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Text */
+.name {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 5px;
+  color: #2f2f2f;
+}
+
+.job {
+  font-size: 1rem;
+  color: #6c6c6c;
+  margin-bottom: 20px;
+}
+
+.text {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 20px 0;
+  color: #4a4a4a;
+  text-align: center;
+  padding: 0 10px;
+}
+
+/* Quote Icons */
+.quote-icon {
+  font-size: 2rem;
+  color: #6c63ff;
+}
+
+.quote-icon.bottom {
+  transform: scaleX(-1);
+  margin-top: 10px;
+}
+
+/* Buttons */
+.arrow-btns {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.arrow-btn {
+  background: #f0f0ff;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1.8rem;
+  color: #6c63ff;
+  transition: 0.3s ease;
+}
+
+.arrow-btn:hover {
+  background: #6c63ff;
+  color: #fff;
+}
+
+/* Surprise Button */
+.surprise-wrapper {
+  margin-top: 25px;
+}
+
+.surprise-btn {
+  background: #6c63ff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.surprise-btn:hover {
+  background: #5148d8;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .card {
+    width: 90%;
+    padding: 25px;
+  }
+
+  .title {
+    font-size: 2rem;
+  }
+}
